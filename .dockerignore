@@ -1,0 +1,9 @@
+.git
+.gitignore
+*.db
+*.log
+tests/
+tmp/
+Dockerfile
+.dockerignore
+README.md
